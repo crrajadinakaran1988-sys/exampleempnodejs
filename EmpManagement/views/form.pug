@@ -1,0 +1,15 @@
+extends layout
+
+block content
+    .card
+        h1 Add Employee
+
+        form(action = "/employee" method = "POST" enctype = "multipart/form-data")
+        input(type = "text" name = "Emp_name" placeholder = "Employee Name")
+        input(type = "text" name = "Emp_designation" placeholder = "Employee Designation")
+        input(type = "text" name = "Emp_email_id" placeholder = "Employee Email Id")
+        input(type = "text" name = "Emp_contact_no" placeholder = "Employee Contact No")
+        input(type = "text" name = "Emp_department" placeholder = "Employee Department")
+        input(type = "text" name = "Emp_DOJ" placeholder = "Employee DOJ")
+        input(type = "text" name = "Emp_location" placeholder = "Employee Location")
+        button(type="submit") Add Employee
